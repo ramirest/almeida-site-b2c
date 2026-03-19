@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: almeida-site-b2c
+    env: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./out
+    branch: main
